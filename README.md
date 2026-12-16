@@ -64,9 +64,13 @@ Heap memory is the part of a program's memory used for dynamic allocation: data 
 
 **1.Write and run your first main function:**
 Every runnable single-file program in an online compiler starts at fn main()
-`fn main() {
+
+```rust
+fn main() {
  println!("Hello from Rust!");
-}`
+}
+```
+
 the ! in println!—it is a macro rather than a regular function.
 
 **2. variables, mutability, and shadowing:**
